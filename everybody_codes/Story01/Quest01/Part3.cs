@@ -15,12 +15,47 @@ public class Part3() : Solution<(ulong A, ulong B, ulong C, ulong X, ulong Y, ul
             .ToString();
     }
     
-    private static ulong Eni(ulong n, ulong exp, ulong mod)
+    private ulong Eni(ulong n, ulong exp, ulong mod)
     {
-        ulong result = 0;
+        HashSet<ulong> found = [];
+        List<ulong> remainders = [];
+
+        List<ulong> loop = [];
+        uint startIndex = 0;
+        
+        ulong score = 1;
         for (ulong i = 0; i < exp; i++)
-            result += Exp(n, exp - i, mod);
-        return result;
+        {
+            score = (score * n) % mod;
+
+            //Console.WriteLine($"score = {score}");
+            //Console.WriteLine($"remainders = {string.Join(", ", remainders)}");
+            
+            if (found.Contains(score))
+            {
+                (loop, startIndex) = CreateLoop(remainders, score);
+                break;
+            }
+            
+            remainders.Add(score);
+            found.Add(score);
+        }
+
+        //Console.WriteLine($"loop: {startIndex} > {string.Join(", ", loop)}");
+        
+        ulong elementsWithoutStart = exp - startIndex;
+        ulong loops = elementsWithoutStart / (uint)loop.Count;
+        ulong afterLoop = elementsWithoutStart % (uint)loop.Count;
+        
+        return remainders[..(int)startIndex].Aggregate(0ul, (a, b) => a + b)
+               + loop.Aggregate(0ul, (a, b) => a + b) * loops 
+               + loop[..(int)afterLoop].Aggregate(0ul, (a, b) => a + b);
+    }
+
+    private static (List<ulong> loop, uint startIndex) CreateLoop(List<ulong> remainders, ulong marker)
+    {
+        int index = remainders.IndexOf(marker);
+        return (remainders[index..], (uint)index);
     }
 
     private static ulong Exp(ulong n, ulong exp, ulong mod)
