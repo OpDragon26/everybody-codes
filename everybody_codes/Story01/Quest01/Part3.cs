@@ -57,21 +57,6 @@ public class Part3() : Solution<(ulong A, ulong B, ulong C, ulong X, ulong Y, ul
         int index = remainders.IndexOf(marker);
         return (remainders[index..], (uint)index);
     }
-
-    private static ulong Exp(ulong n, ulong exp, ulong mod)
-    {
-        ulong score = 1;
-        string steps = Convert.ToString((long)exp, 2);
-        foreach (char step in steps)
-        {
-            score *= score;
-            score %= mod;
-            if (step == '1')
-                score *= n;
-            score %= mod;
-        }
-        return score;
-    }
     
     protected override (ulong A, ulong B, ulong C, ulong X, ulong Y, ulong Z, ulong M)[] ParseInput(List<string> inputFile)
     {
