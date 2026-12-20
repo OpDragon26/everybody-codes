@@ -1,0 +1,201 @@
+ADD id=1 left=[976,N] right=[115,T]
+ADD id=2 left=[130,T] right=[231,Y]
+ADD id=3 left=[106,G] right=[205,X]
+ADD id=4 left=[193,S] right=[295,N]
+ADD id=5 left=[159,M] right=[184,S]
+SWAP 3
+ADD id=6 left=[218,B] right=[221,W]
+ADD id=7 left=[203,G] right=[286,Y]
+ADD id=8 left=[227,G] right=[283,B]
+ADD id=9 left=[236,X] right=[292,R]
+ADD id=10 left=[274,P] right=[269,T]
+SWAP 4
+ADD id=11 left=[194,P] right=[198,T]
+ADD id=12 left=[102,Z] right=[234,H]
+ADD id=13 left=[326,J] right=[170,H]
+ADD id=14 left=[318,V] right=[262,H]
+ADD id=15 left=[110,W] right=[108,B]
+SWAP 9
+ADD id=16 left=[180,R] right=[163,G]
+ADD id=17 left=[299,F] right=[152,T]
+ADD id=18 left=[100,P] right=[249,W]
+ADD id=19 left=[116,P] right=[136,M]
+ADD id=20 left=[272,Y] right=[150,N]
+SWAP 1
+SWAP 18
+ADD id=21 left=[270,H] right=[298,G]
+ADD id=22 left=[303,W] right=[174,Y]
+ADD id=23 left=[296,R] right=[244,Z]
+ADD id=24 left=[300,M] right=[160,F]
+ADD id=25 left=[247,H] right=[256,Y]
+SWAP 1
+SWAP 15
+ADD id=26 left=[140,H] right=[190,R]
+ADD id=27 left=[239,L] right=[230,H]
+ADD id=28 left=[266,G] right=[181,P]
+ADD id=29 left=[129,S] right=[304,X]
+ADD id=30 left=[112,F] right=[321,H]
+SWAP 8
+SWAP 6
+SWAP 19
+ADD id=31 left=[165,B] right=[245,N]
+ADD id=32 left=[310,R] right=[237,Z]
+ADD id=33 left=[117,V] right=[212,G]
+ADD id=34 left=[307,X] right=[631,W]
+ADD id=35 left=[235,L] right=[663,G]
+SWAP 15
+SWAP 17
+SWAP 10
+ADD id=36 left=[254,V] right=[319,H]
+ADD id=37 left=[109,S] right=[741,P]
+ADD id=38 left=[620,J] right=[652,S]
+ADD id=39 left=[297,B] right=[636,Q]
+ADD id=40 left=[643,J] right=[645,F]
+SWAP 10
+SWAP 21
+SWAP 25
+SWAP 11
+ADD id=41 left=[253,M] right=[640,H]
+ADD id=42 left=[288,N] right=[177,Z]
+ADD id=43 left=[878,F] right=[868,M]
+ADD id=44 left=[314,F] right=[811,T]
+ADD id=45 left=[831,P] right=[475,S]
+SWAP 36
+SWAP 31
+SWAP 38
+SWAP 17
+ADD id=46 left=[524,H] right=[557,L]
+ADD id=47 left=[808,L] right=[600,B]
+ADD id=48 left=[512,X] right=[649,V]
+ADD id=49 left=[889,Z] right=[166,B]
+ADD id=50 left=[162,H] right=[561,P]
+SWAP 45
+SWAP 7
+SWAP 14
+SWAP 38
+SWAP 2
+ADD id=51 left=[582,X] right=[603,M]
+ADD id=52 left=[637,F] right=[328,T]
+ADD id=53 left=[628,L] right=[387,Y]
+ADD id=54 left=[605,Y] right=[548,R]
+ADD id=55 left=[790,V] right=[215,P]
+SWAP 5
+SWAP 51
+SWAP 39
+SWAP 10
+SWAP 35
+ADD id=56 left=[624,!] right=[882,H]
+ADD id=57 left=[228,V] right=[658,X]
+ADD id=58 left=[784,N] right=[608,X]
+ADD id=59 left=[474,H] right=[809,V]
+ADD id=60 left=[232,N] right=[357,R]
+SWAP 25
+SWAP 39
+SWAP 5
+SWAP 57
+SWAP 38
+SWAP 6
+ADD id=61 left=[895,M] right=[511,P]
+ADD id=62 left=[126,V] right=[786,S]
+ADD id=63 left=[583,R] right=[540,S]
+ADD id=64 left=[596,W] right=[105,C]
+ADD id=65 left=[554,A] right=[788,M]
+SWAP 28
+SWAP 48
+SWAP 61
+SWAP 44
+SWAP 7
+SWAP 5
+ADD id=66 left=[622,K] right=[843,G]
+ADD id=67 left=[876,W] right=[664,R]
+ADD id=68 left=[865,T] right=[642,H]
+ADD id=69 left=[132,S] right=[792,P]
+ADD id=70 left=[634,R] right=[870,V]
+SWAP 43
+SWAP 67
+SWAP 16
+SWAP 52
+SWAP 53
+SWAP 31
+SWAP 22
+ADD id=71 left=[200,Z] right=[195,S]
+ADD id=72 left=[812,V] right=[942,X]
+ADD id=73 left=[623,P] right=[804,R]
+ADD id=74 left=[385,B] right=[386,U]
+ADD id=75 left=[758,W] right=[252,H]
+SWAP 61
+SWAP 59
+SWAP 50
+SWAP 71
+SWAP 42
+SWAP 67
+SWAP 69
+ADD id=76 left=[305,P] right=[506,W]
+ADD id=77 left=[726,T] right=[277,M]
+ADD id=78 left=[887,P] right=[192,N]
+ADD id=79 left=[394,M] right=[866,B]
+ADD id=80 left=[258,S] right=[773,T]
+SWAP 60
+SWAP 5
+SWAP 7
+SWAP 15
+SWAP 58
+SWAP 31
+SWAP 65
+SWAP 28
+ADD id=81 left=[342,T] right=[278,L]
+ADD id=82 left=[161,N] right=[912,T]
+ADD id=83 left=[906,P] right=[219,B]
+ADD id=84 left=[753,Z] right=[599,L]
+ADD id=85 left=[744,B] right=[748,W]
+SWAP 32
+SWAP 29
+SWAP 24
+SWAP 37
+SWAP 65
+SWAP 80
+SWAP 64
+SWAP 39
+ADD id=86 left=[104,V] right=[855,X]
+ADD id=87 left=[146,J] right=[138,Y]
+ADD id=88 left=[516,N] right=[443,F]
+ADD id=89 left=[747,F] right=[127,X]
+ADD id=90 left=[402,V] right=[793,B]
+SWAP 62
+SWAP 43
+SWAP 70
+SWAP 57
+SWAP 74
+SWAP 53
+SWAP 20
+SWAP 29
+SWAP 46
+ADD id=91 left=[764,R] right=[824,H]
+ADD id=92 left=[884,G] right=[327,T]
+ADD id=93 left=[925,X] right=[720,N]
+ADD id=94 left=[498,Y] right=[441,Z]
+ADD id=95 left=[946,M] right=[341,F]
+SWAP 73
+SWAP 94
+SWAP 68
+SWAP 28
+SWAP 31
+SWAP 30
+SWAP 83
+SWAP 57
+SWAP 44
+ADD id=96 left=[659,Y] right=[179,F]
+ADD id=97 left=[282,Z] right=[392,P]
+ADD id=98 left=[857,V] right=[920,L]
+ADD id=99 left=[131,T] right=[952,G]
+ADD id=100 left=[886,F] right=[774,N]
+SWAP 16
+SWAP 68
+SWAP 26
+SWAP 27
+SWAP 44
+SWAP 45
+SWAP 85
+SWAP 51
+SWAP 69
+SWAP 23
