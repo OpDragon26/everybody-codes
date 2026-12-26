@@ -1,7 +1,5 @@
 ﻿using everybody_codes.Lib.General;
-using everybody_codes.Story02.Quest01;
-
-
+using everybody_codes.Story02.Quest02;
 
 Part1 part1 = new Part1();
 part1.Test();
