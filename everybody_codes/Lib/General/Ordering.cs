@@ -16,6 +16,11 @@ public class Ordering<T> : IEnumerable<T> where T : notnull
             Listing.Add(item, Listing.Count);
         }
     }
+
+    public bool Contains(T item)
+    {
+        return Listing.ContainsKey(item);
+    }
     
     public T this[int i] => Order[i];
     public T this[Index i] => Order[i];

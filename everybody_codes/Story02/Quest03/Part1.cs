@@ -9,7 +9,7 @@ public class Part1() : Solution<Die[]>(2,3,1)
         if (Input is null)
             throw new ArgumentException("Input not assigned before execution");
 
-        int total = 0;
+        long total = 0;
 
         while (total < 10000)
             foreach (Die die in Input)
@@ -18,7 +18,7 @@ public class Part1() : Solution<Die[]>(2,3,1)
         return RollCount().ToString();
     }
 
-    private int RollCount() => Input!.Max(d => d.RollNumber);
+    private long RollCount() => Input!.Max(d => d.RollNumber);
 
     protected override Die[] ParseInput(List<string> inputFile)
     {

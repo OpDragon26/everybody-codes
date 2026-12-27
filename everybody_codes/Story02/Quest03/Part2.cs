@@ -3,7 +3,7 @@ using everybody_codes.Lib.General;
 
 namespace everybody_codes.Story02.Quest03;
 
-public class Part2() : Solution<(Die[] dice, int[] raceTrack)>(2,3,2)
+public class Part2() : Solution<(Die[] dice, byte[] raceTrack)>(2,3,2)
 {
     private Ordering<Die> Order = new();
     protected override string Solve()
@@ -14,25 +14,38 @@ public class Part2() : Solution<(Die[] dice, int[] raceTrack)>(2,3,2)
         int i = 0;
         while (Ongoing)
         {
-            //Console.WriteLine($"\n {++i}");
-            //Console.WriteLine(Order.ToString(die => $"{Order.IndexOf(die) + 1}"));
+            bool anyChanged = false;
             foreach (Die die in Input.dice)
             {
                 int position = positions[die];
-                //Console.WriteLine($"{die.Index} at {position}");
-                
                 if (position == Input.raceTrack.Length)
                 {
                     Order.Add(die);
                     continue;
                 }
                 
-                int result = die.RollNext();
-                //Console.WriteLine($"Result: {result}");
-                //Console.WriteLine(result == Input.raceTrack[position]);
+                long result = die.RollNext();
                 if (result == Input.raceTrack[position])
+                {
+                    die.PreviousSuccessful = true;
                     positions[die]++;
+                    anyChanged = true;
+                }
+                else
+                    die.PreviousSuccessful = false;
             }
+
+            /*
+            i++;
+            if (anyChanged)
+            {
+                Console.Write($"{i}: ");
+                foreach (Die die in Input.dice)
+                    Console.Write(Order.Contains(die) ? " - " : die.PreviousSuccessful ? $"[{die.Previous}]" : $" {die.Previous} ");
+                Console.WriteLine();
+                //Console.WriteLine(Order.ToString(die => die.Index.ToString()));
+            }
+            */
         }
         
         return Order.ToString(die => die.Index.ToString());
@@ -40,7 +53,7 @@ public class Part2() : Solution<(Die[] dice, int[] raceTrack)>(2,3,2)
 
     private bool Ongoing => Order.Count != Input.dice.Length;
 
-    protected override (Die[] dice, int[] raceTrack) ParseInput(List<string> inputFile)
+    protected override (Die[] dice, byte[] raceTrack) ParseInput(List<string> inputFile)
     {
         Die[] dice = inputFile
             .Where(x => x.Contains('='))
@@ -56,8 +69,8 @@ public class Part2() : Solution<(Die[] dice, int[] raceTrack)>(2,3,2)
             return new Die(index, faces, seed);
         })
             .ToArray();
-        int[] raceTrack = inputFile[^1]
-            .Select(c => (int)c.AsNumber())
+        byte[] raceTrack = inputFile[^1]
+            .Select(c => c.AsNumber())
             .ToArray();
         
         return (dice, raceTrack);
