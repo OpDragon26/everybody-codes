@@ -24,4 +24,13 @@ public class Die(int index, int[] faces, int seed)
         Previous = faces[Current];
         return faces[Current];
     }
+
+    public void Reset()
+    {
+        Previous = 0;
+        PreviousSuccessful = false;
+        RollNumber = 0;
+        Current = 0;
+        Pulse = seed;
+    }
 }

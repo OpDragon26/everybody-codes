@@ -11,7 +11,6 @@ public abstract class Solution<T>(int story, int quest, int part)
     public void Test()
     {
         Console.WriteLine(Title(true));
-
         
         Stopwatch sw = Stopwatch.StartNew();
         bool anyTestCompleted = false;
@@ -28,6 +27,21 @@ public abstract class Solution<T>(int story, int quest, int part)
         }
 
         Console.WriteLine(anyTestCompleted ? "Run completed!\n" : "Run failed! No test files found!\n");
+    }
+
+    public void Test(int test)
+    {
+        Console.WriteLine(Title(true));
+        
+        if (TryReadFile(TestFilePath(test)))
+        {
+            Stopwatch sw = Stopwatch.StartNew();
+            string solution = Solve();
+            sw.Stop();
+            Console.WriteLine($"Run completed!\nSolution: {solution}\nBenchmark: {TimeElapsed(sw.Elapsed)}\n");
+        }
+        else
+            Console.WriteLine("Run failed! File not found.");
     }
 
     public void Complete()
